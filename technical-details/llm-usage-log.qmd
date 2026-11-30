@@ -8,14 +8,14 @@ LLM tools were used in the following way for the tasks below
 
 ## Brainstorming
 
-* To create the initial idea, LLM tools were used to brainstorm ideas and provide feedback and refine the project plan.
+* I gave my ideas and Claude help me be more specific and know exaclty where to look for the data.
 
 ## Writing: 
 
-* Reformating text from bulleted lists into proses 
-* Proofreading
-* Text summarization for literature review 
+* Improve grammar, punctuation and clarification.
+
 
 ## Code: 
 
-* Code commenting and explanatory documentation 
+* Code debbuging when I coud not figure it out on my own.
+
