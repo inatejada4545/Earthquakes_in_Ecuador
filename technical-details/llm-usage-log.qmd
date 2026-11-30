@@ -9,13 +9,17 @@ LLM tools were used in the following way for the tasks below
 ## Brainstorming
 
 * I gave my ideas and Claude help me be more specific and know exaclty where to look for the data.
+* Help me organize my ideas and label them step by step in the cleaning process.
 
 ## Writing: 
 
 * Improve grammar, punctuation and clarification.
+* Help me expressing my ideas in a clear way.
 
 
 ## Code: 
 
-* Code debbuging when I coud not figure it out on my own.
+* Code debbuging when I wrote the API, I was not calling the correct function.
+* I wrote the code to structure the data, just asking claude if everything is correctly labeled.
+* When I cleaned this data, I use llm to tell me exactly what each label was.
 
