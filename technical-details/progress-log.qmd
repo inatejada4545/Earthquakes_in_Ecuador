@@ -15,13 +15,34 @@ Also, describe a log of their project roles.
 
 **S: 29-11-2026** 
 
-* [x] Watch the video and read the instructions 
+* [x] Watch the video and read the instructions.
 * [x] Create the github repository and making sure all the files were uploaded correctly.
-* [x] Delete instructions after reading them 
+* [x] Delete general instructions after reading them. 
+* [x] Do some research and choose a topic.
 
 **M: 30-11-2026**
 * [x] Have a clear research question
-* [x] Finish first part which is data cleanning.
+* [x] Start first part which is data cleanning.
+* [x] Face any problem the dataset might have and solve it.
+* [x] Check the dataset was generated correctly and added to the folder.
+* [x] Get a clean version of the dataset and be ready to analyze it.
+* [x] Move to data collection, use an API to do it.
+* [x] Making sure the files were loaded correctly.
+* [x] Check that the data I wanted is there.
+* [x] make any addjustments for data cleaning and data collection to ensure eveything was correct.
+
+**F: 4-12-2026**
+* [x] Check again for any modifications for data cleaning and data collection.
+* [x] Start working on EDA, look which plots fits the best.
+* [x] Fix any issues on the way in EDA part.
+* [x] Analyze each graph to see how the variables behave.
+* [x] Review content from 5100 to see which statistical test to use.
+* [x] Write the analysis from the eda and next steps
+* [x] Complete EDA and move with supervised learning
+
+
+
+
 
 
 

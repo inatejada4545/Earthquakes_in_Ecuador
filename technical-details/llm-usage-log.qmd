@@ -21,5 +21,8 @@ LLM tools were used in the following way for the tasks below
 
 * Code debbuging when I wrote the API, I was not calling the correct function.
 * I wrote the code to structure the data, just asking claude if everything is correctly labeled.
-* When I cleaned this data, I use llm to tell me exactly what each label was.
+* When I cleaned this data, I use llm to tell me exactly what each label means.
+* Improve my plots, to make them more attractive.
+* Convert some R code to python, since I am using some code from 5100 for the statistics.
+* Ask to build a graph of Ecuador showing the places where the earthquakes happened.
 
