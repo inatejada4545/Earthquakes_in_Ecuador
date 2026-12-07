@@ -40,6 +40,17 @@ Also, describe a log of their project roles.
 * [x] Write the analysis from the eda and next steps
 * [x] Complete EDA and move with supervised learning
 
+**S: 6-12-2026**
+* [x] Final adjustments in EDA
+* [x] Starting working in supervised learning 
+* [x] Work in regression
+* [x] Analyzing what to keep and what to drop for these models
+* [x] Do a comparison of regression models
+* [x] Work in classification
+* [x] Do a comparison of classification models
+
+
+
 
 
 
