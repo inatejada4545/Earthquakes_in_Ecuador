@@ -15,6 +15,7 @@ LLM tools were used in the following way for the tasks below
 
 * Improve grammar, punctuation and clarification.
 * Help me expressing my ideas in a clear way.
+* Help me organize my text.
 
 
 ## Code: 
@@ -25,4 +26,6 @@ LLM tools were used in the following way for the tasks below
 * Improve my plots, to make them more attractive.
 * Convert some R code to python, since I am using some code from 5100 for the statistics.
 * Ask to build a graph of Ecuador showing the places where the earthquakes happened.
+* Ask to verify if my feature selection was right.
+* Ask to verify if I was writing a clear code for regression, not missing anything.
 

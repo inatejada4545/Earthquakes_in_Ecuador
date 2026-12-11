@@ -1,12 +1,19 @@
 # Overview
 
-In this section, provide a high-level overview for technical staff, summarizing the key tasks and processes carried out here. Include the following elements:
+## Goals
 
-- **Goals**: Clearly define the purpose of the tasks or analysis being conducted.
-- **Motivation**: Explain the reasoning behind the work, such as solving a specific problem, improving a system, or optimizing performance.
-- **Objectives**: Outline the specific outcomes you aim to achieve, whether it's implementing a solution, analyzing data, or building a model.
+This page documents how I collected the data for my project on earthquakes in different cities of Ecuador. The goal is to build a large, well documented earthquake dataset that anyone can access, and that allows regression, binary classification and multiclass classification in the later pages. 
 
-This overview should give technical staff a clear understanding of the context and importance of the work, while guiding them on what to focus on in the details that follow.
+### Motivation
+
+I have always lived in Quito and I experienced earthquakes quite often so I decided to analyze this data and see how impactful is to the country. Ecuador lies above the boundary where the Nazca plate slides under the South American plate, which produces frequent and sometimes very damaging earthquakes, such as the 2016 Pedernales earthquake (magnitude 7.8) that killed hundreds of people [@wendel2016]. Quito is also close to the Quito Fault System, an active reverse fault zone that extends over 60 km along the Interandean Depression in northern Ecuador, near the densely populated Quito region [@alvarado2014]. Understanding what kinds of earthquakes happen, how deep they are, and how they compare with the rest of the region can help with hazard awareness and preparedness.
+
+### Objectives
+
+- Collect earthquake records for Ecuador through an API  from the USGS Earthquake Catalog.
+- Save the raw responses untouched in `data/raw-data` so the work is saved.
+- Describe the structure of the data and define the three prediction targets which are regression, binary and multiclass.
+- Be honest about the limits of the data.
 
 
 

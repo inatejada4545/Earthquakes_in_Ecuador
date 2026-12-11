@@ -73,6 +73,14 @@ Also, describe a log of their project roles.
 * [x] Work on one specific type of clustering: Hierarchical 
 * [x] Compare the results of the models 
 
+**F: 11-12-2026**
+* [x] Keep working on the results of the model 
+* [x] Write comparison, limitations and conclusion
+* [x] Adding all the references to the file 
+* [x] Making sure commits are loading correctly
+* [x] Review again unsupervised file and making sure eveything is perfect
+
+
 
 
 

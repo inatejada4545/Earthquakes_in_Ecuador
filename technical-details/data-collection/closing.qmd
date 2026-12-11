@@ -1,19 +1,16 @@
-# Summary
+## Summary
 
-This section should be written for a **technical audience**, focusing on detailed analysis, factual reporting, and clear presentation of data. The following serves as a guide, but feel free to adjust as needed.
+### Challenges
 
-## Challenges
+- The area rectangles don't follow country borders. They take in some ocean and small parts of Colombia and Peru, so the cleaning step keeps only events in Ecuador, using the `place` text.
+- Fields like `felt`, `cdi`, `mmi` and `alert` are empty for most smaller earthquakes, because they depend on people's reports or on larger events. The `nst`, `gap` and `dmin` columns are also incomplete for some events. For `felt`, an empty value most likely means nobody reported the earthquake, so we count it as zero reports. 
+- A minimum magnitude of 4.0 gives a good dataset, but this catalog doesn't record small earthquakes in Ecuador.
+- The binary and multiclass targets may be unbalanced. We will check this in the exploratory analysis.
 
-- Discuss any technical challenges faced during the project, such as data limitations, computational issues, or obstacles encountered during analysis.
-- Explain unexpected results and their technical implications.
-- Identify areas for future work, including potential optimizations, further analysis, or scaling solutions.
+### Benchmarks
 
-## Benchmarks
+The total number of events in Ecuador is 1242 and the number within 200 km of Quito is 431.
 
-- Compare your findings to relevant research, industry benchmarks, or intuitive expectations, if applicable.
+### Conclusion
 
-## Conclusion and Future Steps
-
-- Summarize the key technical points and outcomes of the project.
-- Suggest potential improvements or refinements to this part of the project.
-- Based on the results, provide actionable recommendations for further research or optimization efforts.
+I built a clean earthquake dataset for Ecuador from the USGS API, saved it without modifying it, and defined three targets. Then, I did some cleaning, only keeping events in Ecuador, handling missing values, creating the final target columns, and starting the exploratory analysis with a better look at the area around Quito.

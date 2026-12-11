@@ -6,7 +6,7 @@
 
 ## Suggested page structure
 
-Here’s one suggested structure for organizing your technical pages. You can adjust this as needed:
+Here’s one suggested structurclae for organizing your technical pages. You can adjust this as needed:
 
 `Audience`:Remember that these are written for a technical audience. Assume they have completed the DSAN program, but would appreciate refreshers of the important concepts. 
 

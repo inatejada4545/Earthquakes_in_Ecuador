@@ -1,5 +1,11 @@
 # Methods
 
-In this section, provide an overview summary of the methods used on this page. This should include a brief description of the key techniques, algorithms, tools, or processes employed in your work. Make sure to outline the approach taken for data collection, processing, analysis, or any specific technical steps relevant to the project.
+I use the USGS FDSN Event Web Service, a REST API. A request is an HTTP GET call to the `/query` endpoint. The parameters set the dates, the area where a rectangle given by minimum and maximum latitude and longitude, the minimum magnitude and the output format. The service returns the matching earthquakes as GeoJSON.
 
-If you are developing a package, include a reference to the relevant documentation and provide a link here for easy access. Ensure that the package details are properly documented in its dedicated section, but mentioned and connected here for a complete understanding of the methods used in this project.
+How the download works:
+
+- One rectangle can't cover both the mainland and the Galápagos Islands without taking in a huge stretch of ocean. We query two smaller rectangles and label each row with the area it came from.
+- One request returns at most 2000 events. We ask for one year at a time. If a request hits the cap, the code splits that date range in half and tries again, so no events are lost.
+- Each raw response is saved as a JSON file, and the code skips files that already exist. Anyone can rerun the download, and it avoids sending extra requests to the USGS servers.
+- Date ranges that touch at their edges could return the same event twice, so we drop repeated event IDs when combining the files.
+- This page only collects the data and flattens it into a table. The rectangles also include small parts of Colombia and Peru. Keeping only events in Ecuador happens on the data cleaning page, using the `place` text.
