@@ -2,17 +2,17 @@
 
 ## Goals
 
-This page documents how I collected the data for my project on earthquakes in different cities of Ecuador. The goal is to build a large, well documented earthquake dataset that anyone can access, and that allows regression, binary classification and multiclass classification in the later pages. 
+In this document I describe the process of acquiring the data for my project on earthquakes in various Ecuadorian cities. The end result will be a large, accessible earthquake database. The intention is to also create a database that will be used in future chapters for binary, multi class and regression analyses. 
 
 ### Motivation
 
-I have always lived in Quito and I experienced earthquakes quite often so I decided to analyze this data and see how impactful is to the country. Ecuador lies above the boundary where the Nazca plate slides under the South American plate, which produces frequent and sometimes very damaging earthquakes, such as the 2016 Pedernales earthquake (magnitude 7.8) that killed hundreds of people [@wendel2016]. Quito is also close to the Quito Fault System, an active reverse fault zone that extends over 60 km along the Interandean Depression in northern Ecuador, near the densely populated Quito region [@alvarado2014]. Understanding what kinds of earthquakes happen, how deep they are, and how they compare with the rest of the region can help with hazard awareness and preparedness.
+I am from Quito so earthquakes are part of my daily life and that is what first interested me in this subject. Ecuador is located along the subduction zone of the Nazca plate, which slides beneath the South American plate. This explains the numerous earthquakes that have affected Ecuador including the deadly 2016 Pedernales earthquake (7.8 Mw) which killed hundreds of people [@wendel2016]. Also of concern to the residents of Quito, is the Quito fault system. This is a 60km reverse fault that runs through the Inter-Andean depression in Ecuador [@alvarado2014]. Knowing the characteristics of earthquakes in the region can lead to higher public awareness of risk and assist in preparation for future events.
 
 ### Objectives
 
-- Collect earthquake records for Ecuador through an API  from the USGS Earthquake Catalog.
-- Save the raw responses untouched in `data/raw-data` so the work is saved.
-- Describe the structure of the data and define the three prediction targets which are regression, binary and multiclass.
+- Download the data using the USGS Earthquake Catalog API.
+- The raw responses should be saved in ‘data/raw-data’ to allow easy reproducibility of the workflow.
+- Analyze the raw data and explain the structure. Based on this, define the three target variables for the regression, binary and multiclass tasks.
 - Be honest about the limits of the data.
 
 

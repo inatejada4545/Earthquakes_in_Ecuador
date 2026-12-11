@@ -1,11 +1,11 @@
 # Methods
 
-I use the USGS FDSN Event Web Service, a REST API. A request is an HTTP GET call to the `/query` endpoint. The parameters set the dates, the area where a rectangle given by minimum and maximum latitude and longitude, the minimum magnitude and the output format. The service returns the matching earthquakes as GeoJSON.
+I use the USGS FDSN Event Web Service, a REST API. An HTTP GET request is made to the `/query` endpoint. Parameters define the time window of interest, spatial bounding box (min and max latitude and longitude), min magnitude of earthquake to include, and response format. Results are returned in GeoJSON format.
 
 How the download works:
 
-- One rectangle can't cover both the mainland and the Galápagos Islands without taking in a huge stretch of ocean. We query two smaller rectangles and label each row with the area it came from.
-- One request returns at most 2000 events. We ask for one year at a time. If a request hits the cap, the code splits that date range in half and tries again, so no events are lost.
-- Each raw response is saved as a JSON file, and the code skips files that already exist. Anyone can rerun the download, and it avoids sending extra requests to the USGS servers.
-- Date ranges that touch at their edges could return the same event twice, so we drop repeated event IDs when combining the files.
-- This page only collects the data and flattens it into a table. The rectangles also include small parts of Colombia and Peru. Keeping only events in Ecuador happens on the data cleaning page, using the `place` text.
+- Because mainland Ecuador and the Galápagos Islands are located some distance apart, covering both with one bounding box would include a massive amount of ocean. Therefore, we use two separate bounding boxes. Records are tagged with the name of the area from which they were queried.
+- The USGS server caps the number of records returned in any response at 2,000. For each request, we query records for one year. If more than 2,000 records are returned, the year is split into two halves and queried separately to ensure all records are downloaded.
+- Each raw response is stored in a JSON file. Files already downloaded are skipped to avoid making more requests than necessary to the USGS servers.
+- Sometimes earthquakes are reported near the boundary of the dates in consecutive years. To avoid duplicate records, duplicates are removed based on the event ID.
+- The data displayed on this page is raw and un-filtered. Some of the rectangular query boundaries include portions of Colombia and Peru. Filtering records to include only those within the borders of Ecuador is done on the data cleaning page based on ‘place’ information.

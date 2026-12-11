@@ -2,15 +2,15 @@
 
 ### Challenges
 
-- The area rectangles don't follow country borders. They take in some ocean and small parts of Colombia and Peru, so the cleaning step keeps only events in Ecuador, using the `place` text.
-- Fields like `felt`, `cdi`, `mmi` and `alert` are empty for most smaller earthquakes, because they depend on people's reports or on larger events. The `nst`, `gap` and `dmin` columns are also incomplete for some events. For `felt`, an empty value most likely means nobody reported the earthquake, so we count it as zero reports. 
-- A minimum magnitude of 4.0 gives a good dataset, but this catalog doesn't record small earthquakes in Ecuador.
-- The binary and multiclass targets may be unbalanced. We will check this in the exploratory analysis.
+- The rectangles do not conform to country boundaries. Thus, they include some ocean, and parts of Peru and Colombia. Hence, the events were cleaned to include only those within Ecuador based on the `place` text.
+- Most smaller earthquakes will have blanks for fields such as `felt`, `cdi`, `mmi` and `alert` as they require people to report on them. It is very likely that an earthquake with a value of blank for `felt` has zero people who felt the earthquake. Columns such as `nst`, `gap` and `dmin` may also contain blanks. 
+- A magnitude threshold of 4.0 returns a reasonable dataset.
+- The binary and multiclass target variable(s) may have some class imbalance. I will check during the exploratory analysis phase.
 
 ### Benchmarks
 
-The total number of events in Ecuador is 1242 and the number within 200 km of Quito is 431.
+The number of earthquakes within Ecuador is 1242, with 431 being within 200 km of Quito.
 
 ### Conclusion
 
-I built a clean earthquake dataset for Ecuador from the USGS API, saved it without modifying it, and defined three targets. Then, I did some cleaning, only keeping events in Ecuador, handling missing values, creating the final target columns, and starting the exploratory analysis with a better look at the area around Quito.
+I extracted earthquake data of Ecuador from the USGS API, didn’t change any of the records and saved it. From there I created three targets. Afterwards I cleaned the data, removing events occurring outside of Ecuador, dealt with the missing records, created the last target columns and finally started some exploratory analysis focused on the region of Quito.
