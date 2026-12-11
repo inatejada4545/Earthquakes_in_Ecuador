@@ -58,7 +58,20 @@ Also, describe a log of their project roles.
 * [X] Write an interpretation of the results of every model.
 * [x] Check each model again.
 * [X] Open and do an overview of unsupervised learning file
+* [X] Final checks of supervised learning.
 
+**T: 8-12-2026**
+* [x] Make sure all the commits are reflected on the github page
+* [X] Start working on unsupervised learning 
+* [X] Work on PCA and T-sne
+* [X] Work on clustering 
+
+**T: 10-12-2026**
+* [x] Keep working on Unsupervised file
+* [x] Work on k means 
+* [x] Work on DBSCAN
+* [x] Work on one specific type of clustering: Hierarchical 
+* [x] Compare the results of the models 
 
 
 
