@@ -1,83 +1,31 @@
 ---
-title: "Landing page"
+title: "Shaken, Not Surprised: Earthquakes in Ecuador"
+subtitle: "A data science look at 26 years of earthquakes and what they mean for Quito"
 ---
 
-**Audio instructions:**
+## About this project
 
-If you want, you can listen to the instructions:
+Living in Quito earthquakes are something you get used to. They can be subtle tremors, to more notable ones that make the windows in your home rattle, to ones that can completely alter the country. In this project I will explore which of those earthquakes we can actually feel and if we can use available data immediately after an earthquake to predict the impact it will have.
 
-<audio controls><source src="audio/landing-page-instructions.mp3" type="audio/mpeg"></audio>
+For this study I will be looking at earthquakes from the USGS catalog [@usgs_comcat] with magnitude of 4.0 or greater which took place in Ecuador between the years of 2000 and 2026. This adds up to 1,242 earthquakes.
 
-<sup> **Source**: Text-to-speech conversion done with Amazon Polly on AWS </sup>
+This project is aimed at employees of the government and businesses in Ecuador, as well as people living in Ecuador who wish to learn more about the earthquakes in the country. The findings of this project are presented in the [Report](report/report.qmd). More detailed information on the steps from gathering the data to building the models can be found in **Technical details**.
 
-`Note`: These audio instructions should not be included in your final submission or repository, once you are done wiht them, please delete the files and remove them from the website. 
+## Why it matters
 
-## Getting Started
+Ecuador is located in a seismically active zone as the Nazca plate moves beneath the South American plate. In 2016 there was a 7.8 magnitude earthquake in Pedernales which resulted in hundreds of fatalities and thousands of injuries [@wendel2016]. Quito is located near another active fault system [@alvarado2014]. Knowing which earthquakes are going to be felt most can assist in directing resources to better prepare the most exposed population.
 
-To begin the project, first read the instruction document ([click here](instructions/overview.qmd)). This document is also accessible from the navigation bar.
+## Research questions
 
-Once you’ve completed that, you can proceed with the instructions found throughout the website.
+1. What different types of earthquakes are located in Ecuador, and what are their locations and depths?
+2. How is felt earthquake activity related to the distance from Quito?
+3. Can we estimate earthquake magnitude based on location and depth?
+4. Can we predict whether people will feel an earthquake?
+5. Can we determine the depth of an earthquake without depth data?
+6. Can earthquakes be grouped in cluster based on any of the aforementioned attributes?
 
-## What to Include on This Page
+## Author 
 
-This is the landing page for your project. Content from this page can be reused in sections of your final report.
+## Andreina Tejada 
 
-### Create an "About You" Page  
-
-- Develop your "About You" page. You can reuse content from previous assignments.
-- You can include the content here or on a separate page.
-   - It’s recommended to create one "About You" page for all DSAN projects, with links to your various class projects.
-
-### Create a Landing Page for Your Project  
-
-- Summarize your topic, its significance, related work, and the questions you plan to explore.
-- Draft an introduction with at least **5 research questions**. These may evolve as your project progresses, since data science is an iterative process.
-- Include your data science questions on this page.
-
-### Literature review
-
-Once you decide on a topic, you should `ALWAYS START WITH A LITERATURE REVIEW`, this is particularly important for academic projects.
-
-The literature review is the most important part of most projects. 
-
-It allows you to; 
-
-* 1. Determine what is already known and what has already been tried, so that you `don't re-invent the wheel`.
-* 2. It makes you more of a subject matter expert, allowing you to `ask the right questions`, `target impactful projects`, and `communicate with other professionals`.
-
-> Doing a project that you think will change the world, only to find at the end that a very similar version of your project was already done in the 1980's, isn't a great use of time.
-
-In this section, please do a literature review and cite at least **3 academic publications** per group member, and include **internal academic citations**.
-
-**Optional**: Consider using LLM tools to 10X your literature review, e.g. instead of focusing on 3 papers, aim for 30 or more
-
-By following these steps, you can 10X the efficiency of your literature review process, gaining more insights while minimizing the time spent on manual reading.
-
-1. **Expand Your Literature Search**  
-   Aim to gather a larger pool of papers. Use academic databases (Google Scholar, arXiv, etc.) to find relevant studies and ensure a broad scope.
-
-2. **Skim the Abstracts**  
-   Read the abstracts of each paper to quickly understand their focus and identify those most relevant to your topic. Prioritize these papers for deeper analysis.
-
-3. **Use LLM Tools for Summarization**  
-   Upload the selected papers to an LLM tool capable of text summarization. Have it condense the main points of each paper into a concise, manageable summary (e.g., condense hundreds of pages into a 10-page summary). Carefully review this summary to absorb the key insights.
-
-4. **Leverage Interactive LLM Tools**  
-   Use tools like NotebookLM or other AI-based text digesters to ask specific, targeted questions about the papers:
-   - Example questions:
-     - "In the papers uploaded, did any of them explore XYZ?"
-     - "Which paper is most closely related to the following project idea: [explain idea]?"
-   These tools will help you quickly extract relevant information without re-reading entire papers.
-
-
-## Additional Ideas for things to include 
-
-- **Audience**: Who is this for? Data professionals, businesses, researchers, or curious readers.
-- **Headline**: A captivating title introducing the data science theme (e.g., "Unlocking Insights Through Data Stories").
-- **Introduction**: A brief, engaging overview of what the website offers (e.g., data-driven stories, insights, or case studies).
-- **Questions You Are Addressing**: What do you hope to learn?
-- **Motivation**: Explain why this topic matters, highlighting the importance of data in solving real-world problems.
-- **Key Topics**: List the main focus areas (e.g., machine learning, data visualization, predictive modeling).
-- **Use Cases/Examples**: A brief teaser of compelling stories or case studies you’ve worked on.
-- **Call to Action**: Invite visitors to explore the content, follow along, or contact you for more information.
-- **Visual/Infographic**: Add a simple graphic or visual element to make the page more dynamic.
+An international student from Quito, Ecuador, Andreina Tejada Aguila is a former collegiate tennis player. At present, she is pursuing her Master’s degree in Data Science and Analytics at Georgetown University. With a Computer Science degree as her foundation, she’s fascinated by using data and technology to create business solutions. Fields like data science, business intelligence, database management, and data engineering and analytics spark her interest the most. She has a deep curiosity in discovering the best way to extract and organize data to create a data infrastructure that assists the most efficient way to run a business. This drive to continuously learn more and utilize data science to solve real world business problems is a core part of who she is.
