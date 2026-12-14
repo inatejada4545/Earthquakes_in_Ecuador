@@ -50,7 +50,7 @@ read -p "Do you want to push the website to your Georgetown University (GU) doma
 if [[ "$answer" == "y" || "$answer" == "Y" ]];then
     echo "Pushing website to GU domain"
 
-    rsync -avh _site/ kvlonglgzui@gtown02.reclaimhosting.com:public_html/dsan5000
+    rsync -avh _site/ kvlonglgzui@gtown02.reclaimhosting.com:public_html/
 
     echo "Successfully  pushed to GU domain"
 
