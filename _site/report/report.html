@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>report – DSAN-5000: Project</title>
+<title>Earthquakes in Ecuador: What 26 Years of Data Mean for Preparedness in Quito – DSAN-5000: Project</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -23,7 +23,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -97,10 +117,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../instructions/overview.html"> 
-<span class="menu-text">Instructions</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="../report/report.html" aria-current="page"> 
 <span class="menu-text">Report</span></a>
   </li>  
@@ -155,90 +171,198 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#final-report" id="toc-final-report" class="nav-link active" data-scroll-target="#final-report">Final Report</a>
+  <li><a href="#executive-summary" id="toc-executive-summary" class="nav-link active" data-scroll-target="#executive-summary">Executive summary</a></li>
+  <li><a href="#objective" id="toc-objective" class="nav-link" data-scroll-target="#objective">Objective</a></li>
+  <li><a href="#why-this-matters" id="toc-why-this-matters" class="nav-link" data-scroll-target="#why-this-matters">Why this matters</a></li>
+  <li><a href="#where-the-earthquakes-happen" id="toc-where-the-earthquakes-happen" class="nav-link" data-scroll-target="#where-the-earthquakes-happen">Where the earthquakes happen</a></li>
+  <li><a href="#key-insights" id="toc-key-insights" class="nav-link" data-scroll-target="#key-insights">Key insights</a>
   <ul class="collapse">
-  <li><a href="#guidelines-for-creating-a-good-narrative" id="toc-guidelines-for-creating-a-good-narrative" class="nav-link" data-scroll-target="#guidelines-for-creating-a-good-narrative">Guidelines for Creating a Good Narrative</a></li>
-  <li><a href="#report-content" id="toc-report-content" class="nav-link" data-scroll-target="#report-content">Report Content</a>
-  <ul class="collapse">
-  <li><a href="#case-1-academic-oriented-projects" id="toc-case-1-academic-oriented-projects" class="nav-link" data-scroll-target="#case-1-academic-oriented-projects">Case-1: Academic-Oriented Projects</a></li>
-  <li><a href="#case-2-business-oriented-projects" id="toc-case-2-business-oriented-projects" class="nav-link" data-scroll-target="#case-2-business-oriented-projects">Case-2: Business-Oriented Projects</a></li>
+  <li><a href="#earthquakes-near-quito-are-far-more-likely-to-be-felt" id="toc-earthquakes-near-quito-are-far-more-likely-to-be-felt" class="nav-link" data-scroll-target="#earthquakes-near-quito-are-far-more-likely-to-be-felt">1. Earthquakes near Quito are far more likely to be felt</a></li>
+  <li><a href="#a-major-earthquake-brings-months-of-follow-up-activity" id="toc-a-major-earthquake-brings-months-of-follow-up-activity" class="nav-link" data-scroll-target="#a-major-earthquake-brings-months-of-follow-up-activity">2. A major earthquake brings months of follow-up activity</a></li>
+  <li><a href="#the-models-can-sort-earthquakes-reliably-as-long-as-the-sensors-are-there" id="toc-the-models-can-sort-earthquakes-reliably-as-long-as-the-sensors-are-there" class="nav-link" data-scroll-target="#the-models-can-sort-earthquakes-reliably-as-long-as-the-sensors-are-there">3. The models can sort earthquakes reliably, as long as the sensors are there</a></li>
+  <li><a href="#the-galápagos-need-their-own-plan" id="toc-the-galápagos-need-their-own-plan" class="nav-link" data-scroll-target="#the-galápagos-need-their-own-plan">4. The Galápagos need their own plan</a></li>
   </ul></li>
-  <li><a href="#final-tips" id="toc-final-tips" class="nav-link" data-scroll-target="#final-tips">Final Tips</a></li>
-  </ul></li>
+  <li><a href="#business-implications" id="toc-business-implications" class="nav-link" data-scroll-target="#business-implications">Business implications</a></li>
+  <li><a href="#recommendations" id="toc-recommendations" class="nav-link" data-scroll-target="#recommendations">Recommendations</a></li>
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
+  <li><a href="#conclusion-and-next-steps" id="toc-conclusion-and-next-steps" class="nav-link" data-scroll-target="#conclusion-and-next-steps">Conclusion and next steps</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Earthquakes in Ecuador: What 26 Years of Data Mean for Preparedness in Quito</h1>
+<p class="subtitle lead">Final report for decision makers</p>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-<section id="final-report" class="level1">
-<h1>Final Report</h1>
-<p><strong>Audio instructions:</strong></p>
-<p>If you want, you can listen to the instructions:</p>
-<audio controls="">
-<source src="../audio/report-page.mp3" type="audio/mpeg">
-</audio>
-<p><sup> <strong>Source</strong>: Text-to-speech conversion done with Amazon Polly on AWS </sup></p>
-<p><code>Note</code>: These audio instructions should not be included in your final submission or repository, once you are done wiht them, please delete the files and remove them from the website.</p>
-<p>This report is designed for a <strong>non-technical audience</strong> (e.g., the general public, executives, marketing teams, or clients), focusing on <strong>high-level insights</strong>, <strong>actionable results</strong>, and <strong>visualizations</strong> to convey the impact without requiring technical knowledge. The goal is to highlight how a model affects business strategy or revenue without diving into complex methods.</p>
-<section id="guidelines-for-creating-a-good-narrative" class="level2">
-<h2 class="anchored" data-anchor-id="guidelines-for-creating-a-good-narrative">Guidelines for Creating a Good Narrative</h2>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="executive-summary" class="level2">
+<h2 class="anchored" data-anchor-id="executive-summary">Executive summary</h2>
+<p>Ecuador sits on the boundary of some of the most active tectonic plates on Earth. Those that have lived in Quito understand that earthquakes occur quite frequently there. The question for any business, local government office or first response team is not whether or not earthquakes will occur, but which of those earthquakes people will feel and which earthquake reports contain relevant information for rapid evaluation.</p>
+<p>I gathered information on earthquakes of magnitude 4.0 or larger that occurred in Ecuador, recorded by the U.S. Geological Survey, from January 2000 through November 2026<span class="citation" data-cites="usgs_comcat"><sup><a href="#ref-usgs_comcat" role="doc-biblioref">1</a></sup></span>. After removing unusable data, there were <strong>1,242 earthquakes</strong> total, with 431 earthquakes within 200 km of Quito. Following are my conclusions:</p>
 <ul>
-<li><strong>Clear Purpose</strong>: Define the core message or objective early on.</li>
-<li><strong>Know Your Audience</strong>: Adjust language, tone, and detail based on the audience’s understanding.</li>
-<li><strong>Strong Opening</strong>: Start with a hook that sets context and stakes.</li>
-<li><strong>Logical Flow</strong>: Structure with a clear beginning, middle, and end.</li>
-<li><strong>Key Insights</strong>: Highlight the most important points; avoid unnecessary details or jargon.</li>
-<li><strong>Data Support</strong>: Use data to enhance the narrative without overwhelming.</li>
-<li><strong>Visuals</strong>: Incorporate charts to simplify ideas and engage the audience.</li>
-<li><strong>Actionable Takeaways</strong>: Conclude with recommendations or next steps.</li>
-<li><strong>Authenticity</strong>: Use storytelling to make the content engaging and relatable.</li>
-<li><strong>Revise</strong>: Edit for clarity and impact, removing unnecessary content.</li>
+<li><strong>Earthquakes usually go unnoticed, with the exception of those occurring near Quito.</strong> Of all earthquakes recorded, only about 26% were felt. Of those within 100 km of Quito, <strong>48%</strong> were felt.</li>
+<li><strong>Large earthquakes produce higher activity levels overall, not on a single day.</strong> Normally around 40 earthquakes are recorded per year. In 2016 there were <strong>167</strong> earthquakes recorded, with many being aftershocks of the magnitude 7.8 Pedernales earthquake.</li>
+<li><strong>It is quite easy to predict which earthquakes will be felt.</strong> Based on basic, easily obtainable parameters of an earthquake, my model had an 84% accuracy rate of correctly classifying if an earthquake was felt and the depth class of the earthquake. Guessing would have only given a 37% success rate.</li>
+<li><strong>Estimating earthquake magnitudes with accuracy is dependent on high quality sensors.</strong> The error of the magnitude prediction decreases to 0.28 with the use of the sensor information. Without it, error increases to 0.49.</li>
+<li><strong>Earthquakes in the Galápagos are more numerous</strong> than on the mainland (125 in the data set), but only 2% are felt, compared to 29% for the mainland.</li>
+</ul>
+<p>My advice would be to use preparedness and communication resources to cover the Quito area for some time following a major earthquake. Earthquake sensor networks should be considered an investment since they provide rapid estimates.</p>
+</section>
+<section id="objective" class="level2">
+<h2 class="anchored" data-anchor-id="objective">Objective</h2>
+<p>This project asks the question: <strong>using only public earthquake data, which earthquakes occur in Ecuador, which ones do people experience, and how can we predict them?</strong></p>
+<p>To answer it, I looked at three things for every earthquake:</p>
+<ol type="1">
+<li><strong>How strong was it?</strong> (its magnitude)</li>
+<li><strong>Did people feel it?</strong> (whether anyone reported feeling it)</li>
+<li><strong>How deep was it?</strong> (very shallow, under 20 km; shallow, 20 to 70 km; or intermediate, deeper than 70 km)</li>
+</ol>
+<p>This report was written with risk management in mind for Ecuadorian based staff, operations and assets. This includes city and state governments, insurance companies and businesses in the area. Further technical information explaining how the results on this page were produced can be found elsewhere on this website.</p>
+</section>
+<section id="why-this-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters">Why this matters</h2>
+<p>Ecuador is on the boundary of the Nazca plate and the South American plate. As a result, there are very frequent earthquakes, some of which can be catastrophic. An example of this is the magnitude 7.8 Pedernales earthquake which occurred in 2016 and killed more than 500 people and injured thousands of others<span class="citation" data-cites="wendel2016"><sup><a href="#ref-wendel2016" role="doc-biblioref">2</a></sup></span>. Quito also faces other tectonic threats. One of these is the active 60 km long Quito fault system, located in proximity of the city<span class="citation" data-cites="alvarado2014"><sup><a href="#ref-alvarado2014" role="doc-biblioref">3</a></sup></span>.</p>
+<p>To an organization, an earthquake doesn’t just cause structural damage to facilities. It also creates situations in which staff are unable to report to work, phones become clogged with incoming calls and decisions are made on whether to occupy a particular building. Knowing what type of earthquake will be felt in an area provides helpful information on what facilities to reinforce and focus efforts on.</p>
+</section>
+<section id="where-the-earthquakes-happen" class="level2">
+<h2 class="anchored" data-anchor-id="where-the-earthquakes-happen">Where the earthquakes happen</h2>
+<p>The map illustrates the location of 1242 earthquakes, colored by magnitude. Blue markers denote Quito. To learn the location, depth and magnitude of each event, use the zoom and click function of the interactive map.</p>
+<p><img src="images/map.png" class="img-fluid" alt="Map of 1,242 earthquakes in Ecuador colored by magnitude"></p>
+<p>Most earthquakes do not occur on the fault directly below Quito. Some occur on the coast near Pedernales and Manabi, others in the Amazon of Ecuador, near the Gulf of Guayaquil and also around the Galapagos Islands which are about 1400 km away. Most earthquakes on the map occur within 100 to 500 km of Quito.</p>
+</section>
+<section id="key-insights" class="level2">
+<h2 class="anchored" data-anchor-id="key-insights">Key insights</h2>
+<section id="earthquakes-near-quito-are-far-more-likely-to-be-felt" class="level3">
+<h3 class="anchored" data-anchor-id="earthquakes-near-quito-are-far-more-likely-to-be-felt">1. Earthquakes near Quito are far more likely to be felt</h3>
+<p>Only 328 of the 1,242 earthquakes were reported as felt. Whether an earthquake is felt is highly dependent on its location.</p>
+<p><img src="images/felt_by_distance.png" class="img-fluid" alt="Bar chart of the share of earthquakes reported as felt by distance from Quito: 48% within 100 km, 24% at 100 to 200 km, 31% at 200 to 300 km, 29% at 300 to 500 km and 2% beyond 500 km."></p>
+<p>Near the capital, almost 50% of the earthquakes are felt. From 100 to 500 km the percentage is roughly 25 to 33%, and beyond 500 km very few people are likely to feel the earthquake. Felt earthquakes were found to be of average magnitude of 4.89, while earthquakes not felt was 4.46. This difference is statistically significant. Depth of the earthquake did not have any effect. 23% to 30% of the earthquakes were felt in each depth category.</p>
+<p><strong>In summary:</strong> Since Quito has the largest population and most business in the country, earthquakes in Quito have the highest likelihood of being reported. Therefore, focus for emergency communication and checking of buildings should be in the Quito area.</p>
+</section>
+<section id="a-major-earthquake-brings-months-of-follow-up-activity" class="level3">
+<h3 class="anchored" data-anchor-id="a-major-earthquake-brings-months-of-follow-up-activity">2. A major earthquake brings months of follow-up activity</h3>
+<p><img src="images/per_year.png" class="img-fluid" alt="Bar chart of earthquakes per year from 2000 to 2026. Most years have between 16 and 79 earthquakes, around 40 on average. 2016 stands out with 167."></p>
+<p>The majority of years between 2000 and 2016 had between 20 and 60 earthquakes of magnitude 4 or higher. 2016 had 167 earthquakes because of the many aftershocks following the Pedernales earthquake of April 2016.</p>
+<p><strong>In summary:</strong> Focusing planning on “the big one” is likely inappropriate for most organizations. After a major earthquake there is likely to be numerous aftershocks, each which will likely generate further reports, inspections and other response activities, possibly for many months.</p>
+</section>
+<section id="the-models-can-sort-earthquakes-reliably-as-long-as-the-sensors-are-there" class="level3">
+<h3 class="anchored" data-anchor-id="the-models-can-sort-earthquakes-reliably-as-long-as-the-sensors-are-there">3. The models can sort earthquakes reliably, as long as the sensors are there</h3>
+<p>I used 80% of the earthquake data to create machine learning models, and evaluated them on the other 20%.</p>
+<ul>
+<li><strong>Was it felt?</strong> Of those in the test set, the best performing model correctly identified 84%. While this is close to the 74% you would get if you guessed ‘not felt’ for each earthquake, ‘not felt’ does not recognize a felt earthquake. This is why guessing ‘not felt’ is pointless in this situation. My model gets the majority of those as well.</li>
+<li><strong>How deep was it?</strong> The best performing model identified the earthquake depth in 84% of cases. A simple model guessing the most likely depth class correctly would be about 37% accurate. This was achieved without the use of any depth measurements.</li>
+<li><strong>How strong was it?</strong> The best performing model predicted earthquake magnitude with an average error of about 0.28, and explained 64% of magnitude variance. This performance is primarily because of information on the recording stations, such as the distance to the earthquake and the number of stations that recorded it. When we don’t use this information, the error increases to 0.49.</li>
+</ul>
+<p><strong>What does this mean?</strong> Estimates of magnitude can only be improved with the addition of more recording stations, properly deployed.</p>
+</section>
+<section id="the-galápagos-need-their-own-plan" class="level3">
+<h3 class="anchored" data-anchor-id="the-galápagos-need-their-own-plan">4. The Galápagos need their own plan</h3>
+<p>When I let the computer categorize earthquakes based only on other variables, the main distinction was between the mainland and the Galapagos. Galapagos earthquakes occur near the surface of the earth, far from Quito, are recorded by fewer stations and are reported felt in very few cases. Earthquakes in the mainland do not fall into clean distinct categories.</p>
+<p><strong>What does this mean?</strong> Models, rates and levels set for the mainland should not be applied to earthquakes on the islands. It’s likely very few people on the islands reported feeling these earthquakes because there are very few people there to feel them.</p>
+</section>
+</section>
+<section id="business-implications" class="level2">
+<h2 class="anchored" data-anchor-id="business-implications">Business implications</h2>
+<p>Based on this analysis, the following should be considered by organizations working in Ecuador.</p>
+<ul>
+<li><strong>Exposure is concentrated.</strong> Earthquakes happen throughout Ecuador, but they are concentrated near Quito. If earthquake response resources are spread evenly across the country, some regions will have resources going to waste, while other areas will not have enough.</li>
+<li><strong>Response window is long.</strong> Following a major earthquake is a succession of smaller earthquakes. Public messaging and inspections need to continue during this period.</li>
+<li><strong>Triage is faster than is usually assumed.</strong> Shortly after an earthquake, magnitude, location and several instrument readings are reported. It is possible, using the model, to identify the felt earthquakes from the rest, using these initial reports.</li>
 </ul>
 </section>
-<section id="report-content" class="level2">
-<h2 class="anchored" data-anchor-id="report-content">Report Content</h2>
-<p>These are just examples, you can use any structure that is suitable for your project.</p>
-<section id="case-1-academic-oriented-projects" class="level3">
-<h3 class="anchored" data-anchor-id="case-1-academic-oriented-projects">Case-1: Academic-Oriented Projects</h3>
+<section id="recommendations" class="level2">
+<h2 class="anchored" data-anchor-id="recommendations">Recommendations</h2>
+<p><strong>1. Use a “likely to be felt” screen to determine when to issue alerts.</strong> The model would be the first point of contact to issue alert notices, open help lines and building checks. There are two reasonable settings for the screen:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model setting</th>
+<th>Felt earthquakes caught (test set of 66)</th>
+<th>Alerts that were correct</th>
+<th>Best when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gradient boosting</td>
+<td>40 of 66 (61%)</td>
+<td>74%</td>
+<td>False alarms are costly (for example, public alerts)</td>
+</tr>
+<tr class="even">
+<td>Random forest</td>
+<td>51 of 66 (77%)</td>
+<td>70%</td>
+<td>Missing a felt earthquake is costly (for example, internal safety checks)</td>
+</tr>
+</tbody>
+</table>
+<p>For internal safety checks I would choose the random forest. This setting can catch 11 more of the 66 felt earthquakes, with only a small increase in false alarm rate.</p>
+<p><strong>2. Focus preparedness within 100 km of Quito.</strong> Building inspections, emergency plans and drills should be focused on Quito and areas nearby, as almost half of the earthquakes felt in Ecuador occur in this region.</p>
+<p><strong>3. Assume an aftershock season, not an aftershock day.</strong> Post-earthquake plans should prepare for about four times the typical number of earthquakes in the following year as was the case after the 2016 earthquake.</p>
+<p><strong>4. Expand sensor networks.</strong> Better earthquake coverage would assist utilities, insurers and city administration to name a few. In this database, station availability is the difference between errors in magnitude of 0.28 and 0.49.</p>
+<p><strong>5. Consider the Galapagos Islands individually.</strong> Avoid using mainland risk calculations for the Galapagos.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p>These results should be read with a few cautions in mind:</p>
 <ul>
-<li><strong>Introduction</strong>: Provide an accessible overview and explain the motivation and importance of the research. <em>Example</em>: “This study explores how climate change affects local ecosystems, vital for wildlife conservation.”</li>
-<li><strong>Objective</strong>: Clearly define the research goal and relate it to real-world challenges. <em>Example</em>: “We aim to analyze the effects of air pollution on public health in urban areas.”</li>
-<li><strong>Key Findings</strong>: Present insights without technical terms, focusing on the impact. <em>Example</em>: “Air pollution increases the risk of respiratory diseases by 20%.”</li>
-<li><strong>Methodology Overview</strong>: Briefly explain relevant methods. <em>Example</em>: “We analyzed air quality data from 50 cities and surveyed 10,000 residents.”</li>
-<li><strong>Visualizations</strong>: Use simple graphs and infographics to convey findings. <em>Example</em>: A map showing pollution levels and a bar chart of health risks.</li>
-<li><strong>Societal Implications</strong>: Highlight the broader impact. <em>Example</em>: “This study highlights the need for better air quality policies.”</li>
-<li><strong>Call to Action</strong>: Offer recommendations based on findings. <em>Example</em>: “We recommend city planners invest in green spaces.”</li>
-<li><strong>Conclusion</strong>: Recap the main findings and societal impact. <em>Example</em>: “Understanding pollution’s health impacts will help create healthier cities.”</li>
+<li>The catalog contains earthquakes with magnitudes of 4.0 or greater. Some smaller earthquakes are very likely omitted as well.</li>
+<li>An earthquake was “felt” if someone reported it. There are certainly felt earthquakes that went unreported, particularly in the more remote areas of the country and the islands.</li>
+<li>Earthquakes listed with a depth of exactly 10 km should be treated with skepticism. This is likely a default value, thus making the “very shallow” category unreliable.</li>
+<li>The 2016 aftershocks are very similar to each other. Because of this, very similar events may have been included in both the training and testing datasets. Therefore the actual accuracy of the models is likely a little lower than indicated above.</li>
 </ul>
 </section>
-<section id="case-2-business-oriented-projects" class="level3">
-<h3 class="anchored" data-anchor-id="case-2-business-oriented-projects">Case-2: Business-Oriented Projects</h3>
-<ul>
-<li><strong>Executive Summary</strong>: Summarize key findings and their relevance to business goals. <em>Example</em>: “This report predicts customer churn and offers strategies to reduce churn by 15%.”</li>
-<li><strong>Objective</strong>: Define the problem or question addressed. <em>Example</em>: “This project aims to identify the drivers of customer churn.”</li>
-<li><strong>Key Insights</strong>: Present the most important, actionable insights. <em>Example</em>: “Customers who interact with support twice within 30 days are 25% less likely to churn.”</li>
-<li><strong>Visualizations</strong>: Use clear graphs to convey key insights. <em>Example</em>: A bar chart showing churn likelihood based on engagement.</li>
-<li><strong>Business Implications</strong>: Explain how findings impact business outcomes and offer specific recommendations. <em>Example</em>: “Focus retention efforts on low-engagement customers.”</li>
-<li><strong>Recommendations</strong>: Provide clear, actionable steps with projections. <em>Example</em>: “Implement an automated retention campaign, reducing churn by 10%.”</li>
-<li><strong>Conclusion</strong>: Summarize findings and suggest next steps. <em>Example</em>: “Addressing churn drivers can reduce loss and improve profitability.”</li>
-<li><strong>Appendix</strong> (Optional): Additional charts or explanations for further insights.</li>
-</ul>
+<section id="conclusion-and-next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion-and-next-steps">Conclusion and next steps</h2>
+<p>While earthquakes happen throughout Ecuador, only those that happen near Quito or as aftershocks to a larger earthquake really capture people’s attention. Given adequate data, straightforward models can predict with some confidence whether an earthquake will be felt and what its approximate depth would be.</p>
+<p>As next steps, I would:</p>
+<ol type="1">
+<li>The models should be tested on older earthquakes first to get a better indication of their true performance.</li>
+<li>An earthquake can go unperceived because of lack of inhabitants in the affected area, population density data would be useful to add to the models.</li>
+<li>Small earthquakes that are not in the USGS database may be in Ecuador’s national network database, and should be added as well.</li>
+</ol>
+<p>More details on data sources, processing and analysis, as well as the models used can be found in the <strong>Technical details</strong> section of this site.</p>
 </section>
-</section>
-<section id="final-tips" class="level2">
-<h2 class="anchored" data-anchor-id="final-tips">Final Tips</h2>
-<ul>
-<li><strong>Simplicity</strong>: Avoid jargon; focus on business-relevant insights.</li>
-<li><strong>Visual Focus</strong>: Prioritize charts and graphs over dense text.</li>
-<li><strong>Emphasize Impact</strong>: Always link data insights to business outcomes.</li>
-</ul>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-usgs_comcat" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">U.S. Geological Survey. <a href="https://earthquake.usgs.gov/fdsnws/event/1/"><span>ANSS</span> comprehensive earthquake catalog (<span>ComCat</span>): <span>FDSN</span> event web service</a>. (2026).</div>
+</div>
+<div id="ref-wendel2016" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Wendel, J. <a href="https://doi.org/10.1029/2016EO050671">Ecuador earthquake kills hundreds, injures thousands</a>. <em>Eos</em> <strong>97</strong>, (2016).</div>
+</div>
+<div id="ref-alvarado2014" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Alvarado, A. <em>et al.</em> Active tectonics in <span>Quito</span>, <span>Ecuador</span>, assessed by geomorphological studies, <span>GPS</span> data, and crustal seismicity. <em>Tectonics</em> (2014) doi:<a href="https://doi.org/10.1002/2012TC003224">10.1002/2012TC003224</a>.</div>
+</div>
+</div>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->

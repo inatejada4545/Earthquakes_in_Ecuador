@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Landing page – DSAN-5000: Project</title>
+<title>Shaken, Not Surprised: Earthquakes in Ecuador – DSAN-5000: Project</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -23,7 +23,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -97,10 +117,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./instructions/overview.html"> 
-<span class="menu-text">Instructions</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./report/report.html"> 
 <span class="menu-text">Report</span></a>
   </li>  
@@ -155,14 +171,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#getting-started" id="toc-getting-started" class="nav-link active" data-scroll-target="#getting-started">Getting Started</a></li>
-  <li><a href="#what-to-include-on-this-page" id="toc-what-to-include-on-this-page" class="nav-link" data-scroll-target="#what-to-include-on-this-page">What to Include on This Page</a>
-  <ul class="collapse">
-  <li><a href="#create-an-about-you-page" id="toc-create-an-about-you-page" class="nav-link" data-scroll-target="#create-an-about-you-page">Create an “About You” Page</a></li>
-  <li><a href="#create-a-landing-page-for-your-project" id="toc-create-a-landing-page-for-your-project" class="nav-link" data-scroll-target="#create-a-landing-page-for-your-project">Create a Landing Page for Your Project</a></li>
-  <li><a href="#literature-review" id="toc-literature-review" class="nav-link" data-scroll-target="#literature-review">Literature review</a></li>
-  </ul></li>
-  <li><a href="#additional-ideas-for-things-to-include" id="toc-additional-ideas-for-things-to-include" class="nav-link" data-scroll-target="#additional-ideas-for-things-to-include">Additional Ideas for things to include</a></li>
+  <li><a href="#about-this-project" id="toc-about-this-project" class="nav-link active" data-scroll-target="#about-this-project">About this project</a></li>
+  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
+  <li><a href="#research-questions" id="toc-research-questions" class="nav-link" data-scroll-target="#research-questions">Research questions</a></li>
+  <li><a href="#author" id="toc-author" class="nav-link" data-scroll-target="#author">Author</a></li>
+  <li><a href="#andreina-tejada" id="toc-andreina-tejada" class="nav-link" data-scroll-target="#andreina-tejada">Andreina Tejada</a></li>
   </ul>
 </nav>
     </div>
@@ -171,7 +184,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Landing page</h1>
+<h1 class="title">Shaken, Not Surprised: Earthquakes in Ecuador</h1>
+<p class="subtitle lead">A data science look at 26 years of earthquakes and what they mean for Quito</p>
 </div>
 
 
@@ -188,95 +202,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Audio instructions:</strong></p>
-<p>If you want, you can listen to the instructions:</p>
-<audio controls="">
-<source src="audio/landing-page-instructions.mp3" type="audio/mpeg">
-</audio>
-<p><sup> <strong>Source</strong>: Text-to-speech conversion done with Amazon Polly on AWS </sup></p>
-<p><code>Note</code>: These audio instructions should not be included in your final submission or repository, once you are done wiht them, please delete the files and remove them from the website.</p>
-<section id="getting-started" class="level2">
-<h2 class="anchored" data-anchor-id="getting-started">Getting Started</h2>
-<p>To begin the project, first read the instruction document (<a href="./instructions/overview.html">click here</a>). This document is also accessible from the navigation bar.</p>
-<p>Once you’ve completed that, you can proceed with the instructions found throughout the website.</p>
+<section id="about-this-project" class="level2">
+<h2 class="anchored" data-anchor-id="about-this-project">About this project</h2>
+<p>Living in Quito earthquakes are something you get used to. They can be subtle tremors, to more notable ones that make the windows in your home rattle, to ones that can completely alter the country. In this project I will explore which of those earthquakes we can actually feel and if we can use available data immediately after an earthquake to predict the impact it will have.</p>
+<p>For this study I will be looking at earthquakes from the USGS catalog<span class="citation" data-cites="usgs_comcat"><sup><a href="#ref-usgs_comcat" role="doc-biblioref">1</a></sup></span> with magnitude of 4.0 or greater which took place in Ecuador between the years of 2000 and 2026. This adds up to 1,242 earthquakes.</p>
+<p>This project is aimed at employees of the government and businesses in Ecuador, as well as people living in Ecuador who wish to learn more about the earthquakes in the country. The findings of this project are presented in the <a href="./report/report.html">Report</a>. More detailed information on the steps from gathering the data to building the models can be found in <strong>Technical details</strong>.</p>
 </section>
-<section id="what-to-include-on-this-page" class="level2">
-<h2 class="anchored" data-anchor-id="what-to-include-on-this-page">What to Include on This Page</h2>
-<p>This is the landing page for your project. Content from this page can be reused in sections of your final report.</p>
-<section id="create-an-about-you-page" class="level3">
-<h3 class="anchored" data-anchor-id="create-an-about-you-page">Create an “About You” Page</h3>
-<ul>
-<li>Develop your “About You” page. You can reuse content from previous assignments.</li>
-<li>You can include the content here or on a separate page.
-<ul>
-<li>It’s recommended to create one “About You” page for all DSAN projects, with links to your various class projects.</li>
-</ul></li>
-</ul>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>Ecuador is located in a seismically active zone as the Nazca plate moves beneath the South American plate. In 2016 there was a 7.8 magnitude earthquake in Pedernales which resulted in hundreds of fatalities and thousands of injuries<span class="citation" data-cites="wendel2016"><sup><a href="#ref-wendel2016" role="doc-biblioref">2</a></sup></span>. Quito is located near another active fault system<span class="citation" data-cites="alvarado2014"><sup><a href="#ref-alvarado2014" role="doc-biblioref">3</a></sup></span>. Knowing which earthquakes are going to be felt most can assist in directing resources to better prepare the most exposed population.</p>
 </section>
-<section id="create-a-landing-page-for-your-project" class="level3">
-<h3 class="anchored" data-anchor-id="create-a-landing-page-for-your-project">Create a Landing Page for Your Project</h3>
-<ul>
-<li>Summarize your topic, its significance, related work, and the questions you plan to explore.</li>
-<li>Draft an introduction with at least <strong>5 research questions</strong>. These may evolve as your project progresses, since data science is an iterative process.</li>
-<li>Include your data science questions on this page.</li>
-</ul>
-</section>
-<section id="literature-review" class="level3">
-<h3 class="anchored" data-anchor-id="literature-review">Literature review</h3>
-<p>Once you decide on a topic, you should <code>ALWAYS START WITH A LITERATURE REVIEW</code>, this is particularly important for academic projects.</p>
-<p>The literature review is the most important part of most projects.</p>
-<p>It allows you to;</p>
-<ul>
-<li><ol type="1">
-<li>Determine what is already known and what has already been tried, so that you <code>don't re-invent the wheel</code>.</li>
-</ol></li>
-<li><ol start="2" type="1">
-<li>It makes you more of a subject matter expert, allowing you to <code>ask the right questions</code>, <code>target impactful projects</code>, and <code>communicate with other professionals</code>.</li>
-</ol></li>
-</ul>
-<blockquote class="blockquote">
-<p>Doing a project that you think will change the world, only to find at the end that a very similar version of your project was already done in the 1980’s, isn’t a great use of time.</p>
-</blockquote>
-<p>In this section, please do a literature review and cite at least <strong>3 academic publications</strong> per group member, and include <strong>internal academic citations</strong>.</p>
-<p><strong>Optional</strong>: Consider using LLM tools to 10X your literature review, e.g.&nbsp;instead of focusing on 3 papers, aim for 30 or more</p>
-<p>By following these steps, you can 10X the efficiency of your literature review process, gaining more insights while minimizing the time spent on manual reading.</p>
+<section id="research-questions" class="level2">
+<h2 class="anchored" data-anchor-id="research-questions">Research questions</h2>
 <ol type="1">
-<li><p><strong>Expand Your Literature Search</strong><br>
-Aim to gather a larger pool of papers. Use academic databases (Google Scholar, arXiv, etc.) to find relevant studies and ensure a broad scope.</p></li>
-<li><p><strong>Skim the Abstracts</strong><br>
-Read the abstracts of each paper to quickly understand their focus and identify those most relevant to your topic. Prioritize these papers for deeper analysis.</p></li>
-<li><p><strong>Use LLM Tools for Summarization</strong><br>
-Upload the selected papers to an LLM tool capable of text summarization. Have it condense the main points of each paper into a concise, manageable summary (e.g., condense hundreds of pages into a 10-page summary). Carefully review this summary to absorb the key insights.</p></li>
-<li><p><strong>Leverage Interactive LLM Tools</strong><br>
-Use tools like NotebookLM or other AI-based text digesters to ask specific, targeted questions about the papers:</p>
-<ul>
-<li>Example questions:
-<ul>
-<li>“In the papers uploaded, did any of them explore XYZ?”</li>
-<li>“Which paper is most closely related to the following project idea: [explain idea]?” These tools will help you quickly extract relevant information without re-reading entire papers.</li>
-</ul></li>
-</ul></li>
+<li>What different types of earthquakes are located in Ecuador, and what are their locations and depths?</li>
+<li>How is felt earthquake activity related to the distance from Quito?</li>
+<li>Can we estimate earthquake magnitude based on location and depth?</li>
+<li>Can we predict whether people will feel an earthquake?</li>
+<li>Can we determine the depth of an earthquake without depth data?</li>
+<li>Can earthquakes be grouped in cluster based on any of the aforementioned attributes?</li>
 </ol>
 </section>
+<section id="author" class="level2">
+<h2 class="anchored" data-anchor-id="author">Author</h2>
 </section>
-<section id="additional-ideas-for-things-to-include" class="level2">
-<h2 class="anchored" data-anchor-id="additional-ideas-for-things-to-include">Additional Ideas for things to include</h2>
-<ul>
-<li><strong>Audience</strong>: Who is this for? Data professionals, businesses, researchers, or curious readers.</li>
-<li><strong>Headline</strong>: A captivating title introducing the data science theme (e.g., “Unlocking Insights Through Data Stories”).</li>
-<li><strong>Introduction</strong>: A brief, engaging overview of what the website offers (e.g., data-driven stories, insights, or case studies).</li>
-<li><strong>Questions You Are Addressing</strong>: What do you hope to learn?</li>
-<li><strong>Motivation</strong>: Explain why this topic matters, highlighting the importance of data in solving real-world problems.</li>
-<li><strong>Key Topics</strong>: List the main focus areas (e.g., machine learning, data visualization, predictive modeling).</li>
-<li><strong>Use Cases/Examples</strong>: A brief teaser of compelling stories or case studies you’ve worked on.</li>
-<li><strong>Call to Action</strong>: Invite visitors to explore the content, follow along, or contact you for more information.</li>
-<li><strong>Visual/Infographic</strong>: Add a simple graphic or visual element to make the page more dynamic.</li>
-</ul>
+<section id="andreina-tejada" class="level2">
+<h2 class="anchored" data-anchor-id="andreina-tejada">Andreina Tejada</h2>
+<p>An international student from Quito, Ecuador, Andreina Tejada Aguila is a former collegiate tennis player. At present, she is pursuing her Master’s degree in Data Science and Analytics at Georgetown University. With a Computer Science degree as her foundation, she’s fascinated by using data and technology to create business solutions. Fields like data science, business intelligence, database management, and data engineering and analytics spark her interest the most. She has a deep curiosity in discovering the best way to extract and organize data to create a data infrastructure that assists the most efficient way to run a business. This drive to continuously learn more and utilize data science to solve real world business problems is a core part of who she is.</p>
+
 
 
 </section>
 
-</main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-usgs_comcat" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">U.S. Geological Survey. <a href="https://earthquake.usgs.gov/fdsnws/event/1/"><span>ANSS</span> comprehensive earthquake catalog (<span>ComCat</span>): <span>FDSN</span> event web service</a>. (2026).</div>
+</div>
+<div id="ref-wendel2016" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Wendel, J. <a href="https://doi.org/10.1029/2016EO050671">Ecuador earthquake kills hundreds, injures thousands</a>. <em>Eos</em> <strong>97</strong>, (2016).</div>
+</div>
+<div id="ref-alvarado2014" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Alvarado, A. <em>et al.</em> Active tectonics in <span>Quito</span>, <span>Ecuador</span>, assessed by geomorphological studies, <span>GPS</span> data, and crustal seismicity. <em>Tectonics</em> (2014) doi:<a href="https://doi.org/10.1002/2012TC003224">10.1002/2012TC003224</a>.</div>
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

@@ -45,7 +45,21 @@ fi
 
 
 
+read -p "Do you want to push the website to your Georgetown University (GU) domains folder? (y/n): "  answer
 
+if [[ "$answer" == "y" || "$answer" == "Y" ]];then
+    echo "Pushing website to GU domain"
+
+    rsync -avh _site/ kvlonglgzui@gtown02.reclaimhosting.com:public_html/dsan5000
+
+    echo "Successfully  pushed to GU domain"
+
+elif [[ "$answer" == "n" || "$answer" == "N" ]];then
+    echo "Pushed skipped"
+else
+    echo "Invalid response"
+
+fi
 
 
 # PUSH WEBSITE TO GU DOMAINS 
